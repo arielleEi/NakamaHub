@@ -3,13 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Contacte l'équipe NakamaHub : questions, idées d'articles, partenariats — on lit tout." />
   <title>Contact - NakamaHub</title>
-  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="icon" type="image/png" href="assets/img/logo.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <header>
-    <h1>NakamaHub</h1>
-    <nav>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.png" alt="Logo NakamaHub" />
+      Nakama<span class="highlight">Hub</span>
+    </a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="main-nav">
       <a href="index.html">Accueil</a>
       <a href="about.html">À propos</a>
       <a href="contact.html">Contact</a>
@@ -18,12 +24,52 @@
   </header>
 
   <main>
-    <h2>Contactez-nous</h2>
-    <p>Tu as une question ou une idée ? Envoie-nous un message à <a href="mailto:contact@nakamahub.com">contact@nakamahub.com</a>.</p>
+    <section>
+      <h2>Contactez-nous</h2>
+      <p class="lead">
+        Tu as une question, une idée d'article ou une pépite à nous signaler ?
+        Remplis le formulaire ci-dessous, ou écris-nous directement à
+        <a href="mailto:contact@nakamahub.com">contact@nakamahub.com</a>.
+      </p>
+    </section>
+
+    <section>
+      <form class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Pseudo / Nom *</label>
+          <input type="text" id="name" name="name" autocomplete="name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Adresse e-mail *</label>
+          <input type="email" id="email" name="email" autocomplete="email" required />
+        </div>
+        <div class="form-group">
+          <label for="subject">Sujet</label>
+          <input type="text" id="subject" name="subject" placeholder="Ex : proposition d'article, question, partenariat…" />
+        </div>
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+        <button class="btn" type="submit">Envoyer le message</button>
+        <p class="form-hint">
+          NakamaHub est un site statique : l'envoi ouvre ton logiciel de messagerie avec le message pré-rempli.
+        </p>
+        <p class="form-status" role="status"></p>
+      </form>
+    </section>
   </main>
 
-  <footer>
-    <p>© 2025 NakamaHub - Tous droits réservés</p>
+  <footer class="site-footer">
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="about.html">À propos</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Confidentialité</a>
+    </nav>
+    <p>© <span data-year>2025</span> NakamaHub - Tous droits réservés</p>
   </footer>
+
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
