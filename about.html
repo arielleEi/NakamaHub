@@ -3,13 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="NakamaHub : une communauté en ligne dédiée aux otakus — actualités, critiques et guides animes, mangas et light novels." />
   <title>À propos - NakamaHub</title>
-  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="icon" type="image/png" href="assets/img/logo.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <header>
-    <h1>NakamaHub</h1>
-    <nav>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.png" alt="Logo NakamaHub" />
+      Nakama<span class="highlight">Hub</span>
+    </a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="main-nav">
       <a href="index.html">Accueil</a>
       <a href="about.html">À propos</a>
       <a href="contact.html">Contact</a>
@@ -18,12 +24,65 @@
   </header>
 
   <main>
-    <h2>À propos de NakamaHub</h2>
-    <p>NakamaHub est une communauté en ligne dédiée aux otakus, où passion et partage se rencontrent. Nous proposons des actualités, des critiques et des guides pour t’accompagner dans ton univers préféré.</p>
+    <section class="intro">
+      <h2>À propos de NakamaHub</h2>
+      <p class="lead">
+        NakamaHub est une communauté en ligne dédiée aux otakus, où passion et partage se rencontrent.
+        Nous proposons des actualités, des critiques et des guides pour t'accompagner dans ton univers préféré.
+      </p>
+    </section>
+
+    <section>
+      <h3 class="section-title">Notre mission</h3>
+      <p>
+        « Nakama », c'est le mot japonais pour désigner des compagnons, des camarades liés par une même quête.
+        Notre quête à nous ? T'aider à naviguer dans l'océan infini des animes, mangas et light novels,
+        sans jargon élitiste et sans snobisme. Que tu sois un vétéran qui compte ses figurines par centaines
+        ou un débutant qui vient de finir sa première série, tu es le bienvenu au QG.
+      </p>
+    </section>
+
+    <section>
+      <h3 class="section-title">Ce que tu trouveras ici</h3>
+      <div class="two-col">
+        <div class="info-box">
+          <h4>📺 Animes</h4>
+          <p>Tops par saison, recommandations selon tes goûts et suivi des sorties à ne pas manquer.</p>
+        </div>
+        <div class="info-box">
+          <h4>📚 Mangas</h4>
+          <p>Critiques honnêtes et sans gros spoilers, du dernier shonen en vogue aux seinen méconnus.</p>
+        </div>
+        <div class="info-box">
+          <h4>📖 Light novels</h4>
+          <p>Guides pour débuter, portes d'entrée recommandées et suivi des sorties en français.</p>
+        </div>
+        <div class="info-box">
+          <h4>🤝 Communauté</h4>
+          <p>Tes tops, tes coups de gueule, tes pépites : les meilleurs articles viennent aussi de toi.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro">
+      <h2>Envie de contribuer ?</h2>
+      <p class="lead">
+        Tu as une critique à partager, un top à proposer ou un guide à écrire ?
+        <a href="contact.html">Contacte-nous</a> : la rédaction des nakamas recrute toujours.
+      </p>
+    </section>
   </main>
 
-  <footer>
-    <p>© 2025 NakamaHub - Tous droits réservés</p>
+  <footer class="site-footer">
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="about.html">À propos</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Confidentialité</a>
+    </nav>
+    <p>© <span data-year>2025</span> NakamaHub - Tous droits réservés</p>
   </footer>
+
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

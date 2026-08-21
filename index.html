@@ -3,13 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="NakamaHub — Le QG des Otakus : actualités, critiques manga, tops animes et guides light novels." />
   <title>NakamaHub - Le QG des Otakus</title>
-  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="icon" type="image/png" href="assets/img/logo.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <header>
-    <h1>NakamaHub</h1>
-    <nav>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.png" alt="Logo NakamaHub" />
+      Nakama<span class="highlight">Hub</span>
+    </a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="main-nav">
       <a href="index.html">Accueil</a>
       <a href="about.html">À propos</a>
       <a href="contact.html">Contact</a>
@@ -18,23 +24,80 @@
   </header>
 
   <main>
-    <section class="intro">
-      <h2>Bienvenue sur NakamaHub !</h2>
-      <p>Le QG ultime pour tous les otakus passionnés : actus, critiques, guides, et plus encore.</p>
+    <section class="hero">
+      <img src="assets/img/hero.jpg" alt="Une bande de nakamas dans une ville néon, illustration NakamaHub" />
+      <div class="hero-content">
+        <h2>Bienvenue sur NakamaHub !</h2>
+        <p>Le QG ultime pour tous les otakus passionnés : actus, critiques, guides, et plus encore.</p>
+        <a class="btn" href="#articles-recents">Lire les articles</a>
+        <a class="btn btn-outline" href="about.html">Découvrir le projet</a>
+      </div>
     </section>
 
-    <section class="articles">
-      <h3>Articles récents</h3>
-      <ul>
-        <li><a href="#">Top 10 animes à ne pas rater cet été</a></li>
-        <li><a href="#">Critique manga : "Chainsaw Man" tome 1</a></li>
-        <li><a href="#">Guide pour débuter dans l’univers des light novels</a></li>
-      </ul>
+    <section class="articles" id="articles-recents">
+      <h3 class="section-title">Articles récents</h3>
+      <div class="card-grid">
+        <article class="card">
+          <img class="card-img" src="assets/img/article-ete.jpg" alt="Festival d'été japonais sous les feux d'artifice" />
+          <div class="card-body">
+            <p class="card-meta">Animes · Top · 5 min</p>
+            <h4>Top 10 animes à ne pas rater cet été</h4>
+            <p>La saison estivale est chargée : suites attendues, pépites surprises… voici notre sélection pour ne rien manquer.</p>
+            <a class="card-link" href="articles/top-10-animes-ete-2025.html">Lire l'article →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-img" src="assets/img/article-chainsaw.jpg" alt="Illustration sombre style manga, critique Chainsaw Man" />
+          <div class="card-body">
+            <p class="card-meta">Mangas · Critique · 7 min</p>
+            <h4>Critique manga : « Chainsaw Man » tome 1</h4>
+            <p>Denji, Pochita et une tronçonneuse : plongée dans le premier tome déjanté de Tatsuki Fujimoto.</p>
+            <a class="card-link" href="articles/critique-chainsaw-man-tome-1.html">Lire la critique →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-img" src="assets/img/article-lightnovel.jpg" alt="Pile de light novels sur un bureau cosy" />
+          <div class="card-body">
+            <p class="card-meta">Light Novels · Guide · 6 min</p>
+            <h4>Guide pour débuter dans l'univers des light novels</h4>
+            <p>Par où commencer ? Quels titres choisir ? Notre guide pour faire tes premiers pas dans le format préféré des auteurs d'isekai.</p>
+            <a class="card-link" href="articles/guide-light-novels.html">Lire le guide →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Explorer par catégorie</h3>
+      <p>
+        <a class="tag" href="articles/top-10-animes-ete-2025.html">Animes</a>
+        <a class="tag" href="articles/critique-chainsaw-man-tome-1.html">Mangas</a>
+        <a class="tag" href="articles/guide-light-novels.html">Light Novels</a>
+        <a class="tag" href="about.html">Communauté</a>
+      </p>
+    </section>
+
+    <section class="intro">
+      <h2>Rejoins tes nakamas</h2>
+      <p class="lead">
+        NakamaHub, c'est une communauté de passionnés qui partagent leurs coups de cœur anime, manga et light novel.
+        Une idée d'article, une question ? <a href="contact.html">Écris-nous</a> !
+      </p>
     </section>
   </main>
 
-  <footer>
-    <p>© 2025 NakamaHub - Tous droits réservés</p>
+  <footer class="site-footer">
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="about.html">À propos</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Confidentialité</a>
+    </nav>
+    <p>© <span data-year>2025</span> NakamaHub - Tous droits réservés</p>
   </footer>
+
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
